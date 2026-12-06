@@ -1,6 +1,6 @@
 <div class="news-list">
 {% assign news_limit = include.limit | default: 999 %}
-{% assign news_items = site.data.news %}
+{% assign news_items = site.data.recent_news | concat: site.data.news %}
 {% for item in news_items limit: news_limit %}
   <article class="news-item">
     <div class="news-date">{{ item.date_label }}</div>

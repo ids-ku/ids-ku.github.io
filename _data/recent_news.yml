@@ -1,0 +1,5 @@
+# Add new entries here in reverse chronological order. The earlier archive is in news.yml.
+- date_label: "Nov. 2026"
+  text: "**Prof. Riku Jäntti** of Aalto University visited IDS Lab on November 16. At a BK21 seminar, he spoke to students in our department about how physical-layer AI can improve short-packet communication in industrial IoT networks."
+  link: /assets/images/riku-jantti-bk21-seminar-2026.webp
+  link_label: Seminar photo
