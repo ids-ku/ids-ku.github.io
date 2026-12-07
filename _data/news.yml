@@ -47,6 +47,10 @@
   link: https://doi.org/10.1109/TCOMM.2026.3686733
   link_label: Paper
   source: https://ieeexplore.ieee.org/document/11493499/
+- date_label: "Dec. 2025"
+  text: "**Prof. Riku Jäntti** of Aalto University visited IDS Lab on December 2 and gave a BK21 seminar titled *Ambient Backscatter Using Cellular Signals: A Low-Power Alternative to 3GPP Ambient IoT*."
+  link: /assets/images/riku-jantti-bk21-seminar-2025.webp
+  link_label: Seminar photo
 - date_label: "Jul. 2025"
   text: "**Aeacus: QUIC-powered Low-latency and Strong-consistency Name Resolution in 5G** appears in the July 2025 issue of IEEE Transactions on Mobile Computing."
   link: https://doi.org/10.1109/TMC.2025.3539590
